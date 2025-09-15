@@ -14,7 +14,7 @@ Instead of focusing on code samples, these pages break down the **approach, tool
 ---
 
 ## 📂 Portfolio Pages
-- [CI/CD Pipeline Automation](./CI-CD-Pipeline-Automation)  
+- [CI/CD Pipeline Automation](./CI‐CD‐Pipeline‐Automation)  
 - [Infrastructure as Code](./Infrastructure-as-Code)  
 - [Containerization & Orchestration](./Containerization-and-Orchestration)  
 - [Monitoring & Observability](./Monitoring-and-Observability)  
