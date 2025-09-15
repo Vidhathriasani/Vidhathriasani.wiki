@@ -29,4 +29,4 @@ This Wiki fills that gap by documenting my **hands-on experience, decision-makin
 
 ## 🌐 Connect
 - [LinkedIn](https://www.linkedin.com/in/vidhathri-a-reddy)  
-- [GitHub Profile](https://github.com/vidhathrisani)  
+- [GitHub Profile](https://github.com/vidhathriasani)  
